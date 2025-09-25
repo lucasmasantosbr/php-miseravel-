@@ -1,0 +1,11 @@
+CREATE DATABASE oficina_db;
+USE oficina_db;
+
+CREATE TABLE sobre (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  titulo VCHAR(150) NOT NULL,
+  descricao TEXT NOT NULL,
+  foto_path VCHAR(250),
+  created_at TIMESTAMP DEFAULT
+CURRENT_TIMESTAMP
+);
